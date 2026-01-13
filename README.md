@@ -109,7 +109,7 @@ http://localhost:5173
 ---
 
 ## Live Demo
-(Add deployed Vercel or Netlify link here)
+(https://kanban-board-beta-olive.vercel.app/)
 
 ---
 
